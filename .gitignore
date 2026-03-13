@@ -21,7 +21,6 @@ yarn-error.log
 *.sublime-workspace
 
 # Visual Studio Code
-.vscode/*
 !.vscode/settings.json
 !.vscode/tasks.json
 !.vscode/launch.json
@@ -46,3 +45,7 @@ Thumbs.db
 /test-results/
 /playwright-report/
 /playwright/.cache/
+temp_auto_push.bat
+temp_interactive_push.bat
+branch_structure.json
+config.bat
